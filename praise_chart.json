@@ -1,60 +1,260 @@
 {
-  "updated": "2026-12-03",
-  "basis": "유튜브 한국 검색 결과 조회수 순",
-  "charts": [
+ "updated": "2026-12-03",
+ "basis": "유튜브 한국 검색 결과 조회수 순",
+ "charts": [
+  {
+   "key": "ccm",
+   "title": "CCM",
+   "query": "CCM 찬양",
+   "items": [
     {
-      "key": "ccm",
-      "title": "CCM",
-      "query": "CCM 찬양",
-      "items": [
-        {"id": "c2thCaVZNsA", "title": "주의 옷자락 만지며 (가사) - LAMP", "channel": "Soo-Kyung Kim", "views": "1963만"},
-        {"id": "v90diWh-Obo", "title": "손경민 작곡 은혜의 찬양 모음", "channel": "손경민 김정희 Son Kyungmin Official", "views": "1862만"},
-        {"id": "YnyY7dsWPg0", "title": "나의 하나님 My Lord, My God | 예람워십", "channel": "YERAM WORSHIP", "views": "1538만"},
-        {"id": "DgtY1F99BA4", "title": "손경민 작곡 찬양모음 29곡 (2시간)", "channel": "손경민 김정희 Son Kyungmin Official", "views": "1517만"},
-        {"id": "EMKOtN-tkr4", "title": "유튜브 최고의 찬양 BEST CCM", "channel": "Beecompany 비컴퍼니", "views": "1221만"},
-        {"id": "XyVNVDfdY3w", "title": "은혜아니면 외 50곡 (CCM 50)", "channel": "Beecompany 비컴퍼니", "views": "1181만"},
-        {"id": "9Bw66qpOo_M", "title": "2000년대 수련회를 불태웠던 신나는 찬양 메들리", "channel": "albastian 알바스천", "views": "429만"},
-        {"id": "5E0vBK8m_0A", "title": "[BEST CCM] 은혜로운 찬양 BEST 20", "channel": "Beecompany 비컴퍼니", "views": "416만"},
-        {"id": "Hn1WKNzpzSY", "title": "은혜의 찬송 모음 BEST 50", "channel": "Beecompany 비컴퍼니", "views": "398만"},
-        {"id": "pJXq5GPlmbA", "title": "요게벳의 노래 1시간 - 염평안 feat. 조찬미", "channel": "심리상담사 이에스더", "views": "397만"},
-        {"id": "FylmX6B_U3Q", "title": "아무것도 두려워말라 / 김대환 베스트 찬양모음", "channel": "Beecompany 비컴퍼니", "views": "373만"},
-        {"id": "AwMA0vaczrA", "title": "[ALL DAY CCM] 오늘 이 하루도 - 김대환", "channel": "BEE on the CCM 비온더씨씨엠", "views": "343만"},
-        {"id": "w_T11yd2Pbk", "title": "은혜 (Grace) 클래식 버전 | 2021 극동방송 가을음악회", "channel": "극동방송 아뮤 FEBC A:MU", "views": "286만"},
-        {"id": "ph72EkaBrog", "title": "F.I.A WORSHIP - 신나는 찬송가 리스트 PART 2", "channel": "F.I.A", "views": "272만"},
-        {"id": "qkPLRsaun7I", "title": "[CCM모음] 2023 Best CCM 1시간", "channel": "청순한TV-유튜브교회", "views": "239만"},
-        {"id": "tNuKsD9ESyg", "title": "[1시간 찬양모음] 갓쏭 찬양모음", "channel": "갓쏭 God's Song", "views": "235만"},
-        {"id": "05Be1nEriFs", "title": "위대하신 주 | 남궁송옥 찬양 | 이권희 작곡", "channel": "Hi music 이권희", "views": "222만"},
-        {"id": "Zx22WJkUH2w", "title": "[치유찬양모음] 사명, 주만 바라볼찌라 외", "channel": "우리동산교회TV", "views": "215만"},
-        {"id": "X2v1MomhAdM", "title": "신나는 CCM PLAYLIST 1 (피아편곡 버전 14곡)", "channel": "F.I.A", "views": "201만"},
-        {"id": "2f1YGctBalo", "title": "[Live] 김범수 - 깊어진 삶을 주께", "channel": "컴패션 CompassionKR", "views": "199만"}
-      ]
+     "id": "Vdjk2jozY-o",
+     "title": "길을 만드시는 주 Way Maker | 스캇 브래너 & 리바이츠 | 커뮤니티 워십",
+     "channel": "리바이츠 뮤직",
+     "views": "2462만"
     },
     {
-      "key": "choir",
-      "title": "성가",
-      "query": "성가대 찬양",
-      "items": [
-        {"id": "RAdc5L1nihg", "title": "한국인이 사랑하는 은혜로운 찬송가 베스트 20곡", "channel": "마음과마음의 은혜로운찬송가", "views": "523만"},
-        {"id": "83sZztYtZBk", "title": "송축해 내 영혼 - 할렐루야찬양대", "channel": "사랑의교회", "views": "416만"},
-        {"id": "v9MXBOGz-L8", "title": "거룩한 성 - 노희재 성도", "channel": "사랑의교회", "views": "252만"},
-        {"id": "5jiq-tSSqQs", "title": "[연합찬양대] 주님 다시 오실 때까지", "channel": "연세중앙교회", "views": "230만"},
-        {"id": "6bf3vfVg75Y", "title": "길 만드시는 주 (Way Maker) - 호산나찬양대", "channel": "사랑의교회", "views": "174만"},
-        {"id": "zRQBC9olKO4", "title": "우리", "channel": "Sound of LIFE", "views": "174만"},
-        {"id": "J361QoJrAx8", "title": "연예인 합창단의 찬양 - 하나님의 은혜", "channel": "예수부활나도부활", "views": "157만"},
-        {"id": "OnRECHBUdPg", "title": "200만이 함께한 찬양 Way Maker - 연합찬양대", "channel": "크리스천투데이", "views": "136만"},
-        {"id": "h-CofaLxbvs", "title": "길 만드시는 주 / Way Maker (주일찬양)", "channel": "Sound of LIFE", "views": "131만"},
-        {"id": "4XT8zphdrjw", "title": "마음이 평안해지는 성가 1시간 - 룩스챔버콰이어", "channel": "Lux chamber choir", "views": "126만"},
-        {"id": "DGgn71FLUfc", "title": "은혜로운 찬송가 합창 18곡 - 서울모테트합창단", "channel": "HopeAlways", "views": "98만"},
-        {"id": "WmBny2r7cCE", "title": "국립합창단 찬송가 합창 모음집", "channel": "올에이미디어 AllA Media", "views": "94만"},
-        {"id": "qclOzOiifBE", "title": "오 거룩한 밤 - 시온찬양대", "channel": "사랑의교회", "views": "80만"},
-        {"id": "yK4FTmV_gHc", "title": "시선 - 사랑의교회 할렐루야 찬양대", "channel": "Stephan Oh", "views": "74만"},
-        {"id": "4MaTxSSi_48", "title": "주 예수 나의 산 소망", "channel": "Sound of LIFE", "views": "72만"},
-        {"id": "05ifA_gO-IY", "title": "[부활절 감사] 살아계신 주 - 1만명 찬양", "channel": "JSION ALL", "views": "63만"},
-        {"id": "7KQLcaSHmfg", "title": "주의 은혜라 (주일찬양)", "channel": "Sound of LIFE", "views": "54만"},
-        {"id": "N41QHJURcOQ", "title": "성악가들이 함께 부르는 찬양 - 참 좋으신 주님", "channel": "바리톤 지요한", "views": "50만"},
-        {"id": "1uBsNnvS93k", "title": "할렐루야 - 호산나찬양대", "channel": "사랑의교회", "views": "49만"},
-        {"id": "2wGqiJsWOCY", "title": "기도와 묵상, 평안을 주는 아이노스 합창단 찬송가", "channel": "아이노스합창단", "views": "44만"}
-      ]
+     "id": "c2thCaVZNsA",
+     "title": "주의 옷자락 만지며 (가사)- LAMP (CCM)",
+     "channel": "Soo-Kyung Kim",
+     "views": "1963만"
+    },
+    {
+     "id": "v90diWh-Obo",
+     "title": "손경민 작곡 은혜의 찬양 모음",
+     "channel": "손경민 김정희Son Kyungmin Official",
+     "views": "1862만"
+    },
+    {
+     "id": "DgtY1F99BA4",
+     "title": "손경민 작곡 찬양모음  29곡 (2시간) (중간 광고 없음)",
+     "channel": "손경민 김정희Son Kyungmin Official",
+     "views": "1517만"
+    },
+    {
+     "id": "_nsDTev4yCY",
+     "title": "피아노로 듣는 찬양 • 𝕋𝕙𝕒𝕟𝕜𝕤 / ccm piano cover playlist",
+     "channel": "다미 KIMDAMI",
+     "views": "1351만"
+    },
+    {
+     "id": "Z7R9NJ2ijXU",
+     "title": "내가 너를 도우리라 by 호산나 싱어즈(김종섭)  I Will Help You (ENG SUB)",
+     "channel": "Beecompany 비컴퍼니",
+     "views": "1323만"
+    },
+    {
+     "id": "t9opmaaJ3Sw",
+     "title": "은혜 Grace (feat. 지선 Ji Sun, 이윤화 Lee Yun Hwa, 하니 HANI, 강찬 Kang Chan &...",
+     "channel": "손경민 Son Kyung Min - Topic",
+     "views": "1300만"
+    },
+    {
+     "id": "EMKOtN-tkr4",
+     "title": "유튜브 최고의 찬양  BEST CCM / YouTube BEST CCM",
+     "channel": "Beecompany 비컴퍼니",
+     "views": "1221만"
+    },
+    {
+     "id": "XyVNVDfdY3w",
+     "title": "은혜아니면 외 50곡   Without His Grace...50 song  CCM 50",
+     "channel": "Beecompany 비컴퍼니",
+     "views": "1181만"
+    },
+    {
+     "id": "-2wnqzDBKrs",
+     "title": "찬양자장가 | 우리아이축복송 | CCM Lullaby | Deep Sleep Piano |​​​ Bed Time | Baby Music",
+     "channel": "건반DIARY",
+     "views": "1020만"
+    },
+    {
+     "id": "TtH4qHWdTto",
+     "title": "함께 지어져 가네 Being Built Together ㅣ Youth Revival Busan",
+     "channel": "Team Luke Worship [팀룩워십]",
+     "views": "1017만"
+    },
+    {
+     "id": "BvalcyC9pxw",
+     "title": "[10시간 연속듣기 #1] 마음에 위로와 평안을 주는 찬양 모음 (광고없음) / CCM 피아노 연주 모음/ CCM Piano Instrumental 10 Hours",
+     "channel": "Worship Flow 워십플로우",
+     "views": "1014만"
+    },
+    {
+     "id": "f742p7mQ0Ic",
+     "title": "[2시간] PRAY - 깊은 기도로 인도하는 음악 / Deep Pray Music / Relaxation Music / Meditation Music / God with us",
+     "channel": "Christian BGM 크리스찬 BGM",
+     "views": "915만"
+    },
+    {
+     "id": "2kJ38fGuHSc",
+     "title": "그럼에도 불구하고  by 시와그림 \" Despite All\" (ENG SUB)",
+     "channel": "Beecompany 비컴퍼니",
+     "views": "796만"
+    },
+    {
+     "id": "xi6fmxoVTe8",
+     "title": "보혈을 지나 by 호산나싱어즈",
+     "channel": "Beecompany 비컴퍼니",
+     "views": "735만"
+    },
+    {
+     "id": "09BcoSNaxdk",
+     "title": "F.I.A LIVE WORSHIP - 주가 일하시네 + 물 위를 걷는 자 + 아무것도 두려워 말라 (피아버전)",
+     "channel": "F.I.A",
+     "views": "654만"
+    },
+    {
+     "id": "3gLhf_6TXK0",
+     "title": "[Vol.7] 잠들며 듣는 편안한 CCM 피아노 연주곡 - 크리스찬 BGM",
+     "channel": "Christian BGM 크리스찬 BGM",
+     "views": "597만"
+    },
+    {
+     "id": "QP_0LF5wJgE",
+     "title": "숲속 소리와 함께 듣는 피아노 찬양 (3시간) | Forest Sounds Piano Worship | 찬양 묵상 by 미니뮤직 (중간광고없음)",
+     "channel": "mini Music 미니뮤직",
+     "views": "524만"
+    },
+    {
+     "id": "PQMCAzArz4s",
+     "title": "[늘찬송하면서 Hymns] 보혈찬송 모음  / Hymns for Jesus blood",
+     "channel": "Beecompany 비컴퍼니",
+     "views": "509만"
+    },
+    {
+     "id": "Kxi5G2hwowk",
+     "title": "CCM 피아노 연주 모음집 베스트 50곡 (반복X 중간광고X)",
+     "channel": "Christian BGM 크리스찬 BGM",
+     "views": "505만"
     }
-  ]
+   ]
+  },
+  {
+   "key": "choir",
+   "title": "성가",
+   "query": "성가대 찬양",
+   "items": [
+    {
+     "id": "RAdc5L1nihg",
+     "title": "한국인이 사랑하는 은혜로운찬송가(베스트best) 20곡 연속듣기-( 1집)-찬양/마음과마음",
+     "channel": "마음과마음의 은혜로운찬송가",
+     "views": "523만"
+    },
+    {
+     "id": "83sZztYtZBk",
+     "title": "송축해 내 영혼-할렐루야찬양대",
+     "channel": "사랑의교회",
+     "views": "416만"
+    },
+    {
+     "id": "SqP9Ia4pQH0",
+     "title": "/생활성가 모음 1/ 마음의 위로가 되는 생활성가 모음 (1시간) - Cover by 노래해주리♪",
+     "channel": "노래해주리 JooriSong",
+     "views": "308만"
+    },
+    {
+     "id": "v9MXBOGz-L8",
+     "title": "거룩한 성-노희재 성도",
+     "channel": "사랑의교회",
+     "views": "252만"
+    },
+    {
+     "id": "iwMflzgoweA",
+     "title": "사명 | 김수",
+     "channel": "바이블위드미 [Bible with me]",
+     "views": "233만"
+    },
+    {
+     "id": "5jiq-tSSqQs",
+     "title": "[연합찬양대] 주님 다시 오실 때까지 2017-11-26 [연세중앙교회 윤석전 목사]",
+     "channel": "연세중앙교회 Yonsei Central Church",
+     "views": "230만"
+    },
+    {
+     "id": "Zx22WJkUH2w",
+     "title": "[치유찬양모음] 사명,주만 바라볼찌라,내일 일은 난 몰라요,당신이 지쳐서",
+     "channel": "우리동산교회TV",
+     "views": "215만"
+    },
+    {
+     "id": "p0dRTTA2QVQ",
+     "title": "서인영 교회 CCM 라이브",
+     "channel": "개과천선 서인영",
+     "views": "193만"
+    },
+    {
+     "id": "zRQBC9olKO4",
+     "title": "우리",
+     "channel": "Sound of LIFE",
+     "views": "174만"
+    },
+    {
+     "id": "6bf3vfVg75Y",
+     "title": "[사랑의교회] 길 만드시는 주(Way Maker)-호산나찬양대",
+     "channel": "사랑의교회",
+     "views": "174만"
+    },
+    {
+     "id": "xdJxjYMpGug",
+     "title": "Best Heavenly Christmas Choir Songs 2025 🎄Top Christmas Songs of All Time 🎄 Christmas Playlist",
+     "channel": "Heavenly Christmas",
+     "views": "168만"
+    },
+    {
+     "id": "TlQut8_HWuw",
+     "title": "내 주는 강한성이요/송축해 내영혼:사랑의교회 할렐루야찬양대",
+     "channel": "사랑의교회",
+     "views": "160만"
+    },
+    {
+     "id": "J361QoJrAx8",
+     "title": "연예인 합창단의 찬양 하나님의 은혜",
+     "channel": "예수부활나도부활",
+     "views": "157만"
+    },
+    {
+     "id": "l3h3uEjj6Fc",
+     "title": "은혜 찬양 10곡",
+     "channel": "simple delight",
+     "views": "143만"
+    },
+    {
+     "id": "OnRECHBUdPg",
+     "title": "10.27, 200만이 함께한 찬양 'Way Maker(웨이 메이커, 길을 만드시는 주)' 연합찬양대 #힐링보이스 #유난이 #솔리스트",
+     "channel": "크리스천투데이",
+     "views": "136만"
+    },
+    {
+     "id": "h-CofaLxbvs",
+     "title": "길 만드시는 주 / Way maker 20230326 주일찬양",
+     "channel": "Sound of LIFE",
+     "views": "131만"
+    },
+    {
+     "id": "4XT8zphdrjw",
+     "title": "마음이 평안해지는 가톨릭성가 1시간 듣기 - 룩스챔버콰이어 Lux chamber choir",
+     "channel": "Lux chamber choir 룩스챔버콰이어",
+     "views": "126만"
+    },
+    {
+     "id": "OOg0_7qXHIQ",
+     "title": "회복과 감사의 찬송가10곡ㅣ지친 몸과 마음을 위한 회복과 치유의 찬송모음 | 찬송가 연속듣기 | HYMN | 광고없이 찬양듣기 |  찬송가 연속듣기",
+     "channel": "HOLY NOTE",
+     "views": "113만"
+    },
+    {
+     "id": "ZDnxnWKuqOo",
+     "title": "하나님의 은혜 The Grace of God",
+     "channel": "Hayoon Park 박하윤",
+     "views": "108만"
+    },
+    {
+     "id": "QF0TZNMePpQ",
+     "title": "[최고의 은혜로운 찬양 모음 50]  내 영혼을 채우는 감동의 찬양 모음",
+     "channel": "Beecompany 비컴퍼니",
+     "views": "100만"
+    }
+   ]
+  }
+ ]
 }
